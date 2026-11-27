@@ -1,0 +1,37 @@
+Budget Tracker
+
+Project Description
+
+The Budget Tracker is a simple webpage designed to help users record and organize their expenses. It includes an expense form, an expense table, and helpful instructions.
+
+Project Files
+
+index.html: Contains the structure and content of the Budget Tracker, including the form, expense table, and page sections.
+
+style.css: Controls the appearance of the webpage, including colors, fonts, spacing, borders, buttons, and table styling.
+
+READ. ME.md: Explains the project and describes its files.
+
+Design Features
+
+A consistent purple and lavender color palette.
+
+Google Fonts for clear and readable typography.
+
+Styled form inputs and buttons.
+
+A table with colored headings and alternating row backgrounds.
+
+Padding, margins, borders, and rounded corners to organize page sections.
+
+How to Run
+
+Download or clone the project repository.
+
+Open the project folder.
+
+Open index.html in a web browser.
+
+What I Learned
+
+While building this project, I learned how to use CSS to improve the appearance of an HTML webpage. I practiced applying consistent colors and Google Fonts. I also learned how to style forms and tables using padding, borders, and margins. The box model helped me understand how spacing affects the size and layout of webpage elements. I used alternating table row colors to make information easier to read. This project improved my understanding of how HTML and CSS work together to create an organized webpage.
