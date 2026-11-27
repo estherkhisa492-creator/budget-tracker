@@ -1,0 +1,96 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #F5F3FF;
+    color: #292524;
+    margin: 0;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    color: #4C1D95;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    border: 1px solid #DDD6FE;
+    border-radius: 12px;
+    max-width: 900px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #C4B5FD;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #7C3AED;
+}
+
+button {
+    background-color: #7C3AED;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #5B21B6;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #DDD6FE;
+    text-align: left;
+}
+
+th {
+    background-color: #4C1D95;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F5F3FF;
+}
+
+tbody tr:hover {
+    background-color: #EDE9FE;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+    color: #6B21A8;
+}
